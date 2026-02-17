@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Página de Juego - Escapa del tsunami por cosas randoms 🎮</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e0f7fa;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #007bb5;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #009ecb;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 30px;
+      margin: 20px;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .boton-jugar {
+      display: block;
+      background: #28a745;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 10px;
+      width: 300px;
+      margin: 20px auto 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Escapa del tsunami por cosas randoms 🎮</h1>
+    <p>Una experiencia de Roblox llena de acción y supervivencia</p>
+  </header>
+
+  <nav>
+    <a href="#info">Info del juego</a>
+    <a href="#creador">Creador del juego</a>
+    <a href="#juego">Juego</a>
+  </nav>
+
+  <section id="info">
+    <h2>📘 Info del juego</h2>
+    <p>
+      “Escapa del tsunami por cosas randoms” es un juego de Roblox donde debes sobrevivir
+      a una enorme ola que se acerca 🌊. Aunque la descripción oficial no está publicada
+      en Roblox, la mecánica de este tipo de juegos consiste en moverte rápido y evitar
+      que el tsunami te atrape. 5
+    </p>
+  </section>
+
+  <section id="creador">
+    <h2>👤 Creador del juego</h2>
+    <p>
+      El juego fue creado por el usuario de Roblox <strong>@Guest1017672</strong>. 6
+    </p>
+  </section>
+
+  <section id="juego">
+    <h2>🎮 Juego</h2>
+    <p>
+      Haz click aquí para jugar<br>
+      👇
+    </p>
+    <a class="boton-jugar" href="https://www.roblox.com/es/games/18920752681/Escapa-del-tsunami-por-cosas-randoms" target="_blank">
+      ▶️ Jugar al juego
+    </a>
+  </section>
+
+</body>
+</html>
